@@ -18,9 +18,9 @@ public class ShowGame
 
     public Geometry3D getGeometry(QuartoConfig config)
     {
-        Color boardColor = csg.color(0.8, 0.6, 0.5);
-        Color brick1Color = csg.color(0.5, 0.8, 0.5);
-        Color brick2Color = csg.color(0.5, 0.8, 0.8);
+        Color boardColor = csg.colorRGB(0.8, 0.6, 0.5);
+        Color brick1Color = csg.colorRGB(0.5, 0.8, 0.5);
+        Color brick2Color = csg.colorRGB(0.5, 0.8, 0.8);
         Tools3D tools = new Tools3D(csg);
         QuartoBoard board = new QuartoBoard(csg, tools, config);
         QuartoBrick brick = new QuartoBrick(csg, tools, config);
